@@ -1,0 +1,13 @@
+streamlit
+pandas
+langchain
+langgraph
+ollama
+openpyxl
+scikit-learn
+numpy
+langchain-community
+matplotlib
+seaborn
+pyarrow 
+pdfplumber
